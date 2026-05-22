@@ -1,3 +1,15 @@
+#Landing Page
+
+
+<img width="1289" height="817" alt="Screenshot 2026-05-22 114039" src="https://github.com/user-attachments/assets/922c0b8e-cf64-45f5-9bd8-2b49575cdc47" />
+
+
+#Result Page
+
+
+<img width="1473" height="789" alt="Screenshot 2026-05-22 114144" src="https://github.com/user-attachments/assets/42805757-4f46-4340-af4c-e0d17e2916af" />
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
