@@ -8,7 +8,7 @@ const app = express();
 const PORT = 3000;
 
 // Middleware
-app.use(cors());
+app.use(cors({ origin: ['https://resume-analyzer-llpv.onrender.com', 'http://localhost:5173'] }));
 app.use(express.json());
 
 // Routes
